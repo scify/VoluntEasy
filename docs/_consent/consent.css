@@ -59,7 +59,9 @@
 .scc-banner a.scc-link-dim, .scc-dialog .scc-privacy a { color: inherit; text-decoration: underline; }
 .scc-banner a.scc-link-dim:hover, .scc-dialog .scc-privacy a:hover { color: var(--scc-text); }
 
-/* ----- buttons ----- */
+/* ----- buttons -----
+   Accept, reject and save must look the same (colour, weight, size), so that no
+   choice is promoted. Do not add a highlighted variant. */
 .scc-btn {
   appearance: none; cursor: pointer; font: inherit; font-size: 14px; line-height: 1.4;
   padding: 6px 14px; margin: 0; height: auto; width: auto; min-height: 0;
@@ -67,9 +69,7 @@
   background: var(--scc-surface-2); color: var(--scc-text);
   text-decoration: none; box-shadow: none;
 }
-.scc-btn:hover { border-color: var(--scc-accent); }
-.scc-btn-primary { background: var(--scc-accent); border-color: var(--scc-accent); color: var(--scc-on-accent); font-weight: 600; padding: 6px 16px; }
-.scc-btn-primary:hover { opacity: .9; }
+.scc-btn:hover { border-color: var(--scc-dim); }
 .scc-btn:focus-visible, .scc-switch:focus-visible, .scc-link:focus-visible, .scc-show:focus-visible, .scc-close:focus-visible, .scc-settings-link:focus-visible {
   outline: 2px solid var(--scc-accent); outline-offset: 2px;
 }

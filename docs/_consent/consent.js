@@ -167,7 +167,7 @@
         ]),
         el('div', { class: 'scc-actions' }, [
           el('button', { type: 'button', class: 'scc-btn', text: t.reject, onclick: function () { apply({ analytics: false }, true); } }),
-          el('button', { type: 'button', class: 'scc-btn scc-btn-primary', text: t.acceptAnalytics, onclick: function () { apply({ analytics: true }, true); } })
+          el('button', { type: 'button', class: 'scc-btn', text: t.acceptAnalytics, onclick: function () { apply({ analytics: true }, true); } })
         ])
       ])
     ]);
@@ -218,7 +218,7 @@
       el('div', { class: 'scc-dialog-actions' }, [
         el('button', { type: 'button', class: 'scc-btn', text: t.rejectAll, onclick: function () { closePrefs(); apply({ analytics: false }, true); } }),
         el('button', { type: 'button', class: 'scc-btn', text: t.save, onclick: function () { closePrefs(); apply({ analytics: gaSwitch.getAttribute('aria-checked') === 'true' }, true); } }),
-        el('button', { type: 'button', class: 'scc-btn scc-btn-primary', text: t.acceptAll, onclick: function () { closePrefs(); apply({ analytics: true }, true); } })
+        el('button', { type: 'button', class: 'scc-btn', text: t.acceptAll, onclick: function () { closePrefs(); apply({ analytics: true }, true); } })
       ])
     ]);
     // Before the first choice the dialog cannot be dismissed without a decision.
