@@ -208,6 +208,19 @@ nav a:not(.button):hover { color: var(--ink); }
 .site-footer { border-top: 1px solid var(--line); padding: 32px 0; font-size: 15px; color: var(--ink-soft); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
 .footer-inner p { margin: 0; }
+.footer-link { padding: 0; border: 0; background: none; color: var(--link); font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* Cookie consent (_consent/): the banner and the dialog in the colours of the page.
+   This file loads after consent.css, so these values win, also in dark mode. */
+:root {
+  --scc-bg: var(--surface);
+  --scc-surface-2: var(--tint);
+  --scc-border: var(--line);
+  --scc-text: var(--ink);
+  --scc-dim: var(--ink-soft);
+  --scc-accent: var(--link);
+  --scc-on-accent: var(--ground);
+}
 
 /* The first feature has no picture (the hero shows the volunteers list): its points run in a row */
 .feature:first-of-type .checks { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 24px; }
