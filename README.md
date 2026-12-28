@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/img/logo.png" alt="VoluntEasy" width="240">
+  <img src="https://scify.github.io/static-volunteasy/assets/img/logo.png" alt="VoluntEasy" width="240">
 </p>
 
 <p align="center">
@@ -16,14 +16,14 @@
 </p>
 
 <p align="center">
-  <a href="https://scify.github.io/VoluntEasy/"><strong>Website</strong></a> ·
+  <a href="https://scify.github.io/static-volunteasy/"><strong>Website</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#features">Features</a> ·
   <a href="#contributing">Contributing</a>
 </p>
 
 <p align="center">
-  <img src="docs/assets/video/lifecycle.gif" alt="A coordinator adds an available volunteer to a shift: the shift count goes up and the volunteer becomes active." width="720">
+  <img src="https://scify.github.io/static-volunteasy/assets/video/lifecycle.gif" alt="A coordinator adds an available volunteer to a shift: the shift count goes up and the volunteer becomes active." width="720">
 </p>
 
 ---
@@ -40,7 +40,7 @@ Organisations that work with volunteers often keep them in spreadsheets, e-mail 
 It is free, it runs on your own server, and your data stays with you: no tracking and no third-party services.
 
 <p align="center">
-  <img src="docs/assets/img/hero.png" alt="The VoluntEasy volunteers list with the status of each volunteer, and the card of one volunteer with her hours." width="720">
+  <img src="https://scify.github.io/static-volunteasy/assets/img/hero.png" alt="The VoluntEasy volunteers list with the status of each volunteer, and the card of one volunteer with her hours." width="720">
 </p>
 
 ## Features
@@ -48,17 +48,17 @@ It is free, it runs on your own server, and your data stays with you: no trackin
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/assets/img/tree.png" alt="The organisation tree with three units." width="100%"><br>
+      <img src="https://scify.github.io/static-volunteasy/assets/img/tree.png" alt="The organisation tree with three units." width="100%"><br>
       <strong>Units and onboarding.</strong> Model your organisation as a tree of units. Each unit has coordinators and onboarding steps (for example a first contact, an interview and a training). A volunteer is <em>pending</em> until the steps are complete, then <em>available</em>, and <em>active</em> while in an action.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/assets/img/board.png" alt="The task board of an action." width="100%"><br>
+      <img src="https://scify.github.io/static-volunteasy/assets/img/board.png" alt="The task board of an action." width="100%"><br>
       <strong>Actions, tasks and shifts.</strong> Every action has a task board with tasks, subtasks, checklists and shifts. Assign users and volunteers, drag work from <em>To do</em> to <em>Done</em>, and publish a call-to-action page for sign-ups.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/assets/img/reports.png" alt="The reports page with a monthly bar chart." width="100%"><br>
+      <img src="https://scify.github.io/static-volunteasy/assets/img/reports.png" alt="The reports page with a monthly bar chart." width="100%"><br>
       <strong>Reports.</strong> New volunteers per month, age groups, gender, cities, education levels, interests and the hours given per action. Print the tables or export them to CSV.
     </td>
     <td width="50%" valign="top">
